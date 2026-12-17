@@ -9,7 +9,6 @@
 
 | Project | What it does |
 | --- | --- |
-| [Handwritten Digit Recognition](https://github.com/SanjithPuv/mnist-numpy) | A neural network built from scratch in Python and NumPy, achieving 97.08% MNIST test accuracy. Includes manual backpropagation and a step-by-step tutorial. |
+| [Finger Recognition](https://github.com/SanjithPuv/mnist-numpy) | Uses a live webcam feed to count how many fingers a person holds up in real time. |
 | [NBA Player Predictor](https://github.com/SanjithPuv/nba-player-predictor) | Forecasts NBA player points using historical stats available before tipoff. It ranks relevant reports by vector similarity, then uses them to explain the forecast with citations. Includes a Streamlit app and a command-line interface. |
-| [SAT Math Tutoring](https://github.com/SanjithPuv/sat-math-tutoring) | A responsive tutoring site with interactive SAT math practice. |
-| [Local Business Websites](https://github.com/SanjithPuv/local-business-websites) | Five responsive website concepts for businesses in Cary, Raleigh and Apex, NC. |
+
